@@ -1,2 +1,0 @@
-# clinic-dashboard
-clinicops-dashboard
